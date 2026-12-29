@@ -1,7 +1,7 @@
 {
   "comment": "Plugins in their own repositories that this release offers (INSTALL_PLUGIN, HelixScreen Settings > Plugins) and is tested with (tools/test_plugin_repos.sh). components: Moonraker components that must load (test only). commit: every plugin is pinned (40 hex; plugin API 1.17 for Kiln's own); community plugins (not Kiln's own repositories) also need author (tools/test_plugin_catalog.py, docs/plugins.md). os_line and serial: printers fetch a newer signed copy for their os_line without an OS update (UPDATE_PLUGIN_CATALOG, tools/catalog_publish.py, docs/plugins.md \"Plugin list updates\").",
   "os_line": "1.2",
-  "serial": 2026122500,
+  "serial": 2026122900,
   "plugins": [
     {
       "name": "notify",
@@ -118,7 +118,7 @@
       "title": "Happy Hare",
       "description": "Happy Hare MMU software in place of Kiln's IFS driver: tool changes parked at the toolhead, the IFS synced with the extruder, clog detection from the IFS stall sensors (needs the IFS on Klipper firmware)",
       "url": "https://github.com/KilnOS-Plugins/kiln-happy-hare.git",
-      "commit": "846cedeb8858d4e712051c41c204cbe783dc0f33",
+      "commit": "6919babcdb9a72a8821efcc195d8bc74a2ebc838",
       "author": "moggieuk (Happy Hare), Hunter Laux (AD5X IFS)",
       "requires_os": "1.5",
       "components": [],
@@ -166,7 +166,7 @@
       "title": "pushraker notifications",
       "description": "Push notifications (ntfy, Pushover, Telegram, Discord, e-mail ... with snapshots), Discord status cards and update notices; settings page on port 82. Replaces the notify plugin",
       "url": "https://github.com/DIEHARDave/diehard-pushraker.git",
-      "commit": "c9b48f9d0c79458d55e74551ce329963e4e49bb9",
+      "commit": "4a58792ebaef21ef6dc6dd1a2be0e21f8fa59a47",
       "follow": "tags",
       "author": "DIEHARDave (pushraker by noon92)",
       "requires_os": "1.6",
