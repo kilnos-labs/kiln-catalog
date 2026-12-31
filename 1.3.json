@@ -1,7 +1,7 @@
 {
   "comment": "Plugins in their own repositories that this release offers (INSTALL_PLUGIN, HelixScreen Settings > Plugins) and is tested with (tools/test_plugin_repos.sh). components: Moonraker components that must load (test only). commit: every plugin is pinned (40 hex; plugin API 1.17 for Kiln's own); community plugins (not Kiln's own repositories) also need author (tools/test_plugin_catalog.py, docs/plugins.md). os_line and serial: printers fetch a newer signed copy for their os_line without an OS update (UPDATE_PLUGIN_CATALOG, tools/catalog_publish.py, docs/plugins.md \"Plugin list updates\").",
   "os_line": "1.3",
-  "serial": 2026123100,
+  "serial": 2026123101,
   "plugins": [
     {
       "name": "notify",
@@ -102,9 +102,9 @@
       "title": "Kiln Edge (filament tuning)",
       "description": "Tune a new filament step by step: short test prints for the first layer (Z offset), pressure advance, flow, temperature, retraction and max volumetric speed, quick or full, with pictures of what to look for. Results are kept per filament; the pressure advance is set whenever that filament loads, and HelixScreen and Kiln Fire get the values. Page in Mainsail's menu; runs a root script to take its menu entry out when switched off",
       "url": "https://github.com/djvalic/kiln-edge.git",
-      "commit": "d76d4a40ca29d113d16e8c599ab13a7a0fbd04e0",
+      "commit": "92cb76480194ccf124dbc9858585bc8543ac93b2",
       "requires_os": "1.14",
-      "devices": ["flashforge,ad5x"],
+      "devices": ["flashforge,ad5x", "elegoo,neptune4max"],
       "components": ["kiln_edge"]
     },
     {
